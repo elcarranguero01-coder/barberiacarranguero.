@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#070b18"/><stop offset=".55" stop-color="#101b35"/><stop offset="1" stop-color="#05080f"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22385a"/><stop offset=".5" stop-color="#12223c"/><stop offset="1" stop-color="#091426"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wall)"/>
+  <path d="M0 160H1200M0 690H1200" stroke="#36f7ff" stroke-width="5" opacity=".16" filter="url(#glow)"/>
+  <path d="M40 840L1140 90" stroke="#92ff00" stroke-width="5" opacity=".3" filter="url(#glow)"/>
+  <g fill="url(#panel)" stroke="#29d9ff" stroke-width="3" opacity=".88">
+    <path d="M70 90l90-52 90 52v104l-90 52-90-52z"/><path d="M330 42l90-52 90 52v104l-90 52-90-52z"/><path d="M590 90l90-52 90 52v104l-90 52-90-52z"/><path d="M850 42l90-52 90 52v104l-90 52-90-52z"/>
+    <path d="M200 290l110-64 110 64v128l-110 64-110-64z"/><path d="M520 250l110-64 110 64v128l-110 64-110-64z"/><path d="M840 290l110-64 110 64v128l-110 64-110-64z"/>
+    <path d="M20 510l90-52 90 52v104l-90 52-90-52z"/><path d="M280 530l90-52 90 52v104l-90 52-90-52z"/><path d="M540 490l90-52 90 52v104l-90 52-90-52z"/><path d="M800 530l90-52 90 52v104l-90 52-90-52z"/><path d="M1060 490l90-52 90 52v104l-90 52-90-52z"/>
+    <path d="M180 760l110-64 110 64v128l-110 64-110-64z"/><path d="M500 720l110-64 110 64v128l-110 64-110-64z"/><path d="M820 760l110-64 110 64v128l-110 64-110-64z"/>
+  </g>
+  <g fill="none" stroke="#8dff00" stroke-width="4" opacity=".7" filter="url(#glow)"><path d="M0 760h240"/><path d="M930 220h270"/><path d="M500 0v100"/></g>
+</svg>
